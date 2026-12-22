@@ -91,7 +91,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Contains Duplicate
 - [ ] Single Number
 - [ ] Single Element in a Sorted Array
-- [x] [Majority Element](./Python/Easy/Majority Element/)
+- [x] [Majority Element](./Python/Easy/169. Majority Element/)
 - [ ] Majority Element II
 - [ ] Count Nice Pairs
 
