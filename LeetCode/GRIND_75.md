@@ -69,7 +69,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ### 📂 Matrix
 - [ ] Set Matrix Zeroes
 - [ ] Spiral Matrix
-- [x] [Rotate Image](./Python/Medium/Rotate Image/)
+- [x] [Rotate Image](./Python/Medium/48. Rotate Image/)
 - [ ] Word Search
 
 ### 📂 String
